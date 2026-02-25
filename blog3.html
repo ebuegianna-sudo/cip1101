@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Blog 3</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      /* RESET AND BASE STYLES */
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        min-height: 100vh;
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        background-color: #f7f7f7;
+        display: flex;
+        flex-direction: column;
+      }
+
+      /* HEADER */
+      .header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 15px 40px;
+        width: 100%;
+      }
+      .header a {
+        margin-left: 15px;
+        text-decoration: none;
+        color: black;
+        font-weight: bold;
+      }
+
+      /* HORIZONTAL RULE */
+      hr {
+        border: none;
+        height: 5px;
+        background-color: #e1cead;
+        width: 100%;
+        display: block;
+        flex-shrink: 0;
+      }
+
+      /* MAIN CONTENT */
+      .content {
+        max-width: 900px;
+        width: 100%;
+        margin: 40px auto;
+        padding: 0 20px;
+        flex: 1; /* pushes footer down */
+      }
+
+      h1,
+      h3,
+      h4 {
+        margin: 20px 0 10px;
+      }
+
+      p {
+        margin-bottom: 20px;
+      }
+
+      /* IMAGES & LAYOUT */
+      .img-right,
+      .img-left {
+        width: 250px;
+        margin: 10px 20px;
+      }
+
+      .img-right {
+        float: right;
+      }
+      .img-left {
+        float: left;
+      }
+
+      .caption {
+        font-size: 14px;
+        color: #555;
+        text-align: center;
+        margin-bottom: 20px;
+      }
+
+      .clearfix::after {
+        content: "";
+        display: table;
+        clear: both;
+      }
+
+      /* BLOG NAVIGATION LINKS */
+      .blog-links a {
+        display: inline-block;
+        margin-right: 15px;
+        text-decoration: none;
+        color: #000;
+        font-weight: bold;
+      }
+
+      /* FOOTER */
+      footer {
+        background-color: #e1cead;
+        text-align: center;
+        padding: 20px 0;
+        margin-top: 40px;
+        width: 100%;
+      }
+
+      footer a {
+        color: black;
+        text-decoration: none;
+        margin: 0 10px;
+      }
+
+      /* BACK TO TOP BUTTON */
+      .back-to-top {
+        text-decoration: none;
+        font-weight: bold;
+        color: black;
+        background-color: #e1cead;
+        border-radius: 5px;
+        padding: 10px 20px;
+        display: inline-block;
+      }
+
+      .categories {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        margin-top: 10px;
+      }
+
+      .categories a {
+        text-decoration: none;
+        color: black;
+        font-weight: bold;
+        font-size: 18px; /* looks like h3 */
+        font-family: Georgia, "Times New Roman", Times, serif;
+      }
+
+      .back-to-top-essay {
+        display: block;
+        text-decoration: none;
+        font-weight: bold;
+        color: black;
+        background-color: #e1cead;
+        border-radius: 5px;
+        padding: 10px 20px;
+        width: fit-content;
+        margin: 20px auto;
+      }
+
+      .back-to-top-blog {
+        display: inline-block;
+        margin: 20px 0;
+        text-decoration: none;
+        font-weight: bold;
+        color: black;
+        background-color: #e1cead;
+        border-radius: 5px;
+        padding: 10px 20px;
+      }
+
+      .jump-to-bottom {
+        display: inline-block;
+        margin: 20px 0;
+        text-decoration: none;
+        font-weight: bold;
+        color: black;
+        background-color: #e1cead;
+        border-radius: 5px;
+        padding: 10px 20px;
+      }
+
+      .button-row {
+        display: flex;
+        justify-content: space-between; /* one left, one right */
+        align-items: center; /* same vertical level */
+        margin: 20px 0;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header id="top" class="header">
+      <a href="images/index/PennyWrinkleLogo.png" target="_self">
+        <img
+          src="images/index/PennyWrinkleLogo.png"
+          alt="Logo"
+          title="Penny Wrinkle Logo PNG"
+          height="50"
+        />
+      </a>
+      <div>
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact</a>
+        <a href="biography.html">About Me</a>
+        <a href="#pages">Pages</a>
+        <a href="index.html#pages">Blogs</a>
+        <a href="photogallery.html">Gallery</a>
+        <a href="media.html">Media</a>
+      </div>
+    </header>
+
+    <hr />
+
+    <!-- CONTENT -->
+    <div class="content">
+      <h1 id="top">Why Technology Is More Human Than We Think</h1>
+      <h4>Written By: <b>Penny Wrinkle</b></h4>
+      <h4>Date: <b>02/03/2026</b></h4>
+
+      <br /><br />
+      <a href="images/blog3/telescopes.png">
+        <img
+          src="images/blog3/telescopes.png"
+          alt="Telescope Image"
+          title="Telescope Image"
+          style="width: 250px; margin-left: 37%; margin-right: 50%"
+        />
+      </a>
+      <br /><br />
+
+      <h2>Categories:</h2>
+      <div class="categories">
+        <a href="#part1">Part 1</a>
+        <a href="#part2">Part 2</a>
+        <a href="#part3">Part 3</a>
+      </div>
+      <br />
+      <a href="#bottom" class="back-to-top-essay">Jump to the Bottom</a>
+      <br />
+      <nr></nr>
+      <br />
+
+      <h3 id="part1">CS, A Bird Cage for Math Addicts?</h3>
+      <div class="clearfix">
+        <a href="images/blog3/sheldon.jpg" target="_self">
+          <img
+            src="images/blog3/sheldon.jpg"
+            class="img-right"
+            alt="Sheldon Cooper"
+            title="Sheldon Cooper Image"
+          />
+        </a>
+        <p>
+          Majority of society characterize programmers, developers, and
+          researchers as total nerds who constantly wear jackets and crunch
+          numbers for a living. There is some truth to that, some of them just
+          hide it better. As a computer science student,
+          <b
+            >this course feels like a math major in disguise and a living prison
+            as someone who loves too much freedom</b
+          >. I have no clear goal for myself yet. Technology just seems so
+          robotic. Nurses, doctors, or maybe diplomats save and inspire lives
+          which is a fulfilling reason to keep going besides earning money. But
+          <b
+            >what could be fulfilling about being a person in technology? What
+            is human about technology?</b
+          >
+          I’ve recently realized what could be and what I could be. And I will
+          tell you with this story.
+        </p>
+      </div>
+
+      <div class="button-row">
+        <a href="#bottom" class="jump-to-bottom">Go to Bottom</a>
+        <a href="#top" class="back-to-top-blog">Go Back to Top</a>
+      </div>
+
+      <br /><br />
+      <div style="text-align: center; margin: 20px 0">
+        <img
+          src="images/index/border.png"
+          alt="Border"
+          title="Border PNG"
+          width="600px;"
+        />
+      </div>
+
+      <h3 id="part2">Purpose Born From a Noble Testimony</h3>
+      <div class="clearfix">
+        <a href="images/blog3/praying.avif" target="_self">
+          <img
+            src="images/blog3/praying.avif"
+            class="img-left"
+            alt="Praying Hands Image"
+            title="Praying Hands PNG"
+          />
+        </a>
+        <p>
+          Recently I attended a funeral. A church-mate of mine died from cancer
+          and she was a breadwinner for her family all at the same time. Her
+          testimony, the way she lived, truly inspired me and a lot of people
+          who knew her. As I sat listening to the preacher talk about her, I
+          realized that <b>she is not the only one with this kind of story</b>.
+          When I went home, me and my friend talked about it. I asked him
+          <b
+            >why is it that great inventions like rocket ships, automated cars,
+            and artificial intelligence exist, but there is no cure for cancer
+            yet. We live in a world where we progress more trying to talk to
+            aliens than totally outsmarting cells that turn on us</b
+          >. It’s sad, but actually, this tells us just how amazing technology
+          actually is because it can do both even if one process is slower than
+          the other. Through the means of technology; chemotherapy,
+          immunotherapy, and AI-detectors that detect cancer cells before they
+          multiply exists now thanks to persevering researchers, developers, and
+          biologists. It’s so amazing that if people from 50 years ago look at
+          the solutions humans have developed for cancer during modern times,
+          <b>to them it would look like a cure—it would look like hope</b>.
+          After all, flu was a deadly thing centuries ago. Now, I’m writing this
+          blog with a headache and nonstop sniffing. This is me experiencing the
+          product of technology in real time, and personally speaking, it’s an
+          underrated privilege. And I've come to realize that if ever I choose a
+          job, <b>I want to help people experience that same privilege</b>,
+          especially in honor to my church mate who did not experience a direct
+          cure to her sickness, and to a lot of people experiencing the same
+          thing.
+        </p>
+      </div>
+
+      <div class="button-row">
+        <a href="#bottom" class="jump-to-bottom">Go to Bottom</a>
+        <a href="#top" class="back-to-top-blog">Go Back to Top</a>
+      </div>
+
+      <br /><br />
+      <div style="text-align: center; margin: 20px 0">
+        <img
+          src="images/index/border.png"
+          alt="Border"
+          title="Border PNG"
+          width="600px;"
+        />
+      </div>
+
+      <h3 id="part3">The Human In Technology</h3>
+      <div class="clearfix">
+        <a href="images/blog3/woman.jpg" target="_self">
+          <img
+            src="images/blog3/woman.jpg"
+            class="img-right"
+            alt="Woman Scientist Image"
+            title="Woman Scientist PNG"
+            style="width: 300px"
+          />
+        </a>
+        <p>
+          People have always been curious about how the world works, and
+          <b>math and science are just tools we use to explore that curiosity</b
+          >. Without Thomas Edison, we’d probably still be lighting candles, and
+          without the Greeks, we wouldn’t even have trigonometry—the same math
+          that helps keep buildings standing today. Even now, researchers are
+          still working nonstop to understand and fight cancer. That’s when it
+          hit me:
+          <b
+            >math and science aren’t proof that humans are geniuses, they’re
+            proof that humans care enough to keep asking questions</b
+          >. Every discovery adds another layer to the world we live in, slowly
+          making life safer, easier, and more comfortable.
+          <b>Being curious and being helpful are almost the same thing</b>. So
+          technology isn’t some cold, robotic field meant only for prodigies or
+          unbeatable chess players. At its core,
+          <b
+            >it’s just people who are curious, persistent, and trying to make
+            life a little better</b
+          >. And maybe someday I can do the same thing.
+        </p>
+      </div>
+
+      <!-- Blog navigation links -->
+      <div
+        class="blog-links"
+        id="pages"
+        style="text-align: center; margin: 40px 0"
+      >
+        <h3 id="bottom">Navigate:</h3>
+        <a href="index.html">Home</a>
+        <a href="blog1.html">Blog 1</a>
+        <a href="blog2.html">Blog 2</a>
+        <a href="media.html">Media</a>
+      </div>
+
+      <div style="text-align: center; margin: 30px 0">
+        <a href="#top" class="back-to-top">Go back to the top</a>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>&copy; 2026 Penny Wrinkler. All Rights Reserved.</p>
+      <p>
+        <a href="index.html">Home</a> | <a href="contact.html">Contact</a> |
+        <a href="biography.html">About Me</a>
+      </p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Blog 2</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      /* RESET AND BASE STYLES */
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        min-height: 100vh;
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        background-color: #f7f7f7;
+        display: flex;
+        flex-direction: column;
+      }
+
+      /* HEADER */
+      .header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 15px 40px;
+        width: 100%;
+      }
+      .header a {
+        margin-left: 15px;
+        text-decoration: none;
+        color: black;
+        font-weight: bold;
+      }
+
+      /* HORIZONTAL RULE */
+      hr {
+        border: none;
+        height: 5px;
+        background-color: #e1cead;
+        width: 100%;
+        display: block;
+        flex-shrink: 0;
+      }
+
+      /* MAIN CONTENT */
+      .content {
+        max-width: 900px;
+        width: 100%;
+        margin: 40px auto;
+        padding: 0 20px;
+        flex: 1; /* pushes footer down */
+      }
+
+      h1,
+      h3,
+      h4 {
+        margin: 20px 0 10px;
+      }
+
+      p {
+        margin-bottom: 20px;
+      }
+
+      /* IMAGES & LAYOUT */
+      .img-right,
+      .img-left {
+        width: 250px;
+        margin: 10px 20px;
+      }
+
+      .img-right {
+        float: right;
+      }
+      .img-left {
+        float: left;
+      }
+
+      .caption {
+        font-size: 14px;
+        color: #555;
+        text-align: center;
+        margin-bottom: 20px;
+      }
+
+      .clearfix::after {
+        content: "";
+        display: table;
+        clear: both;
+      }
+
+      /* BLOG NAVIGATION LINKS */
+      .blog-links a {
+        display: inline-block;
+        margin-right: 15px;
+        text-decoration: none;
+        color: #000;
+        font-weight: bold;
+      }
+
+      /* FOOTER */
+      footer {
+        background-color: #e1cead;
+        text-align: center;
+        padding: 20px 0;
+        margin-top: 40px;
+        width: 100%;
+      }
+
+      footer a {
+        color: black;
+        text-decoration: none;
+        margin: 0 10px;
+      }
+
+      /* BACK TO TOP BUTTON */
+      .back-to-top {
+        text-decoration: none;
+        font-weight: bold;
+        color: black;
+        background-color: #e1cead;
+        border-radius: 5px;
+        padding: 10px 20px;
+        display: inline-block;
+      }
+
+      .back-to-top-essay {
+        display: block;
+        text-decoration: none;
+        font-weight: bold;
+        color: black;
+        background-color: #e1cead;
+        border-radius: 5px;
+        padding: 10px 20px;
+        width: fit-content;
+        margin: 20px auto;
+      }
+
+      .categories {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        margin-top: 10px;
+      }
+
+      .categories a {
+        text-decoration: none;
+        color: black;
+        font-weight: bold;
+        font-size: 18px; /* looks like h3 */
+        font-family: Georgia, "Times New Roman", Times, serif;
+      }
+
+      .jump-to-bottom {
+        display: inline-block;
+        margin: 20px 0;
+        text-decoration: none;
+        font-weight: bold;
+        color: black;
+        background-color: #e1cead;
+        border-radius: 5px;
+        padding: 10px 20px;
+      }
+
+      .back-to-top-blog {
+        display: inline-block;
+        margin: 20px 0;
+        text-decoration: none;
+        font-weight: bold;
+        color: black;
+        background-color: #e1cead;
+        border-radius: 5px;
+        padding: 10px 20px;
+      }
+
+      .jump-to-bottom {
+        display: inline-block;
+        margin: 20px 0;
+        text-decoration: none;
+        font-weight: bold;
+        color: black;
+        background-color: #e1cead;
+        border-radius: 5px;
+        padding: 10px 20px;
+      }
+
+      .button-row {
+        display: flex;
+        justify-content: space-between; /* one left, one right */
+        align-items: center; /* same vertical level */
+        margin: 20px 0;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header id="top" class="header">
+      <a href="images/index/PennyWrinkleLogo.png" target="_self">
+        <img
+          src="images/index/PennyWrinkleLogo.png"
+          alt="Logo"
+          title="Penny Wrinkle Logo PNG"
+          height="50"
+        />
+      </a>
+      <div>
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact</a>
+        <a href="biography.html">About Me</a>
+        <a href="#pages">Pages</a>
+        <a href="index.html#pages">Blogs</a>
+        <a href="photogallery.html">Gallery</a>
+        <a href="media.html">Media</a>
+      </div>
+    </header>
+
+    <hr />
+
+    <!-- CONTENT -->
+    <div class="content">
+      <h1>Why Guitars Have Good Parenting Skills</h1>
+      <h4>Written By: <b>Penny Wrinkle</b></h4>
+      <h4>Date: <b>02/03/2026</b></h4>
+
+      <br /><br />
+      <a href="images/blog2/guitarBG.png">
+        <img
+          src="images/blog2/guitarBG.png"
+          alt="Guitar Image"
+          title="Guitar PNG"
+          style="width: 250px; margin-left: 40%; margin-right: 50%"
+        />
+      </a>
+      <br /><br />
+
+      <!--TEST-->
+      <h2>Categories:</h2>
+      <div class="categories">
+        <a href="#part1">Part 1</a>
+        <a href="#part2">Part 2</a>
+        <a href="#part3">Part 3</a>
+      </div>
+      <br />
+      <a href="#bottom" class="back-to-top-essay">Jump to the Bottom</a>
+      <br />
+      <nr></nr>
+      <br />
+
+      <h3 id="part1">An Unexpected Pillar of Strength</h3>
+      <div class="clearfix">
+        <a href="images/blog2/students.jpg" target="_self">
+          <img
+            src="images/blog2/students.jpg"
+            class="img-right"
+            alt="Student Struggles"
+            title="Students PNG"
+          />
+        </a>
+        <p>
+          Burnout is an inevitable part of being a student—unless one is somehow
+          superhuman. People cope in different ways: some overeat, some
+          under-eat, and some simply withdraw.
+          <b>I cope through an object: my white guitar</b>. It may sound
+          materialistic, but this instrument has taught me lessons about
+          patience, persistence, and passion that feel almost human.
+          <b
+            >Over time, it has become more than a tool; it has become a
+            companion in navigating the challenges of life and study</b
+          >. Looking at my hands now, scarred and callused from hours of
+          practice,
+          <b
+            >I realize just how much they reflect the effort and lessons behind
+            every chord I play</b
+          >.
+        </p>
+      </div>
+
+      <div class="button-row">
+        <a href="#bottom" class="jump-to-bottom">Go to Bottom</a>
+        <a href="#top" class="back-to-top-blog">Go Back to Top</a>
+      </div>
+      <br />
+
+      <br />
+      <div style="text-align: center; margin: 20px 0">
+        <img
+          src="images/index/border.png"
+          alt="Border"
+          title="Border PNG"
+          width="600px;"
+        />
+      </div>
+
+      <h3 id="part2">An Object As A Lifelong Companion</h3>
+      <div class="clearfix">
+        <a href="images/blog2/guitar.jpg" target="_self">
+          <img
+            src="images/blog2/guitar.jpg"
+            class="img-left"
+            alt="Guitar"
+            title="Guitar PNG"
+          />
+        </a>
+        <p>
+          Let me begin by saying, for some reason, my grandmother cherished my
+          hands. When I was a little younger than I was, my grandmother would
+          not let me wash the dishes, and she says it was to keep my hands
+          youthful. She would always compare her hands to mine, pointing out how
+          wrinkly hers was. That wish was shattered when my uncle chose to gift
+          me a guitar now that I’m in college. Unfortunately, since I’ve owned a
+          guitar, the tips of my fingers have become callused and layers of skin
+          would willingly un-attach itself from my fingers. I would purposefully
+          make my cousins uncomfortable by grazing the tip of my fingers onto
+          their arms and they would get chills by how scaly it felt, that’s just
+          how bad it is. With the way my hands look, nobody would dare hold
+          them, yet ironically, I could play the most romantic songs if I wanted
+          to. I have to thank my calluses because playing the guitar became less
+          painful.
+          <b
+            >Whenever I get tired of wrestling with complex concepts—especially
+            programming—I just pick it up and play, and somehow, I feel better
+            almost instantly</b
+          >. Both guitar and programming take practice, but
+          <b>guitar feels more rewarding</b> because you can hear your progress
+          right away. Press the strings correctly, and it sounds beautiful.
+          Programming only really clicks after hours of squeezing out brain
+          juice and figuring out some bigger life purpose.
+        </p>
+      </div>
+
+      <div class="button-row">
+        <a href="#bottom" class="jump-to-bottom">Go to Bottom</a>
+        <a href="#top" class="back-to-top-blog">Go Back to Top</a>
+      </div>
+      <br />
+
+      <div style="text-align: center; margin: 20px 0">
+        <img
+          src="images/index/border.png"
+          alt="Border"
+          title="Border PNG"
+          width="600px;"
+        />
+      </div>
+
+      <h3 id="part3">Pain As The Counterpart of Passion</h3>
+      <div class="clearfix">
+        <a href="images/blog2/passion.webp">
+          <img
+            src="images/blog2/passion.webp"
+            class="img-right"
+            alt="Passion"
+            title="Passion PNG"
+          />
+        </a>
+        <p>
+          Even if guitar is seen as a creative hobby, it subtly teaches you
+          about life—that
+          <b
+            >success and satisfaction can only be felt after you’ve endured
+            enough pain and learnt enough lessons to experience reward</b
+          >. Guitar is supposed to be my little escape, but it doesn’t let me
+          fully relax. Even when I play, I still have to keep practicing, keep
+          getting better. It’s like life doesn’t really give us a break. Even
+          the “fun” things push you to improve, like the universe just wants you
+          to keep leveling up. <b>Guitar reminds me that passion matters</b>.
+          Even if it hurts, even if it’s frustrating, you keep going—because you
+          want it to sound good, because you want to get better at something.
+          <b
+            >And eventually, you can look at your hands—ugly, callused, maybe a
+            little scaly—and think that these very hands worked for it, and
+            that’s kind of satisfying</b
+          >. That’s what the little things, like guitar, teach you.
+        </p>
+      </div>
+
+      <!-- Blog navigation links -->
+      <div
+        class="blog-links"
+        id="pages"
+        style="text-align: center; margin: 40px 0"
+      >
+        <h3 id="bottom">Navigate:</h3>
+        <a href="index.html">Home</a>
+        <a href="blog1.html">Blog 1</a>
+        <a href="blog3.html">Blog 3</a>
+        <a href="media.html">Media</a>
+      </div>
+
+      <div style="text-align: center; margin: 30px 0">
+        <a href="#top" class="back-to-top">Go back to the top</a>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>&copy; 2026 Penny Wrinkler. All Rights Reserved.</p>
+      <p>
+        <a href="index.html">Home</a> | <a href="contact.html">Contact</a> |
+        <a href="biography.html">About Me</a>
+      </p>
+    </footer>
+  </body>
+</html>

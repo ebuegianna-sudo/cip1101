@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Blog 1</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      /* RESET AND BASE */
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html,
+      body {
+        height: 100%;
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        background-color: #f7f7f7;
+      }
+
+      body {
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+      }
+
+      /* HEADER */
+      .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 40px;
+        background-color: #fff;
+        width: 100%;
+      }
+
+      .header a {
+        margin-left: 15px;
+        text-decoration: none;
+        color: black;
+        font-weight: bold;
+      }
+
+      /* HORIZONTAL RULE */
+      hr {
+        border: none;
+        height: 5px;
+        background-color: #e1cead;
+        width: 100%;
+        display: block;
+        flex-shrink: 0;
+      }
+
+      /* CONTENT */
+      .content {
+        flex: 1;
+        max-width: 900px;
+        width: 100%;
+        margin: 40px auto;
+        padding: 0 20px;
+      }
+
+      h1,
+      h3,
+      h4 {
+        margin: 20px 0 10px;
+      }
+
+      p {
+        margin-bottom: 20px;
+      }
+
+      /* IMAGE ALIGNMENTS */
+      .img-left {
+        float: left;
+        margin: 0 20px 20px 0;
+        width: 250px;
+      }
+
+      .img-right {
+        float: right;
+        margin: 0 0 20px 20px;
+        width: 250px;
+      }
+
+      .clearfix::after {
+        content: "";
+        display: table;
+        clear: both;
+      }
+
+      .caption {
+        font-size: 14px;
+        color: #555;
+        text-align: center;
+        margin-bottom: 20px;
+      }
+
+      /* NAVIGATION LINKS */
+      .blog-links {
+        text-align: center;
+        margin: 40px 0;
+      }
+
+      .blog-links a {
+        display: inline-block;
+        margin: 0 10px;
+        text-decoration: none;
+        color: #000;
+        font-weight: bold;
+      }
+
+      /* BACK TO TOP BUTTON */
+      .back-to-top {
+        display: inline-block;
+        text-decoration: none;
+        font-weight: bold;
+        color: black;
+        background-color: #e1cead;
+        border-radius: 5px;
+        padding: 10px 20px;
+        margin: 20px 0;
+      }
+
+      .back-to-top-essay {
+        display: block;
+        text-decoration: none;
+        font-weight: bold;
+        color: black;
+        background-color: #e1cead;
+        border-radius: 5px;
+        padding: 10px 20px;
+        width: fit-content;
+        margin: 20px auto;
+      }
+
+
+      /* FOOTER */
+      footer {
+        background-color: #e1cead;
+        text-align: center;
+        padding: 20px 0;
+        width: 100%;
+        margin-top: auto; /* Stick footer at bottom */
+      }
+
+      footer a {
+        color: black;
+        text-decoration: none;
+        margin: 0 10px;
+      }
+
+      /* CENTER IMAGES IN CONTENT */
+      .center-img {
+        display: block;
+        margin: 0 auto 20px auto;
+        max-width: 100%;
+      }
+
+      .categories {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+      }
+
+      .categories a {
+        text-decoration: none;
+        color: black;
+      }
+
+      /* TEST */
+      .jump-to-bottom {
+        display: inline-block;
+        margin: 20px 0;
+        text-decoration: none;
+        font-weight: bold;
+        color: black;
+        background-color: #e1cead;
+        border-radius: 5px;
+        padding: 10px 20px;
+      }
+
+      .back-to-top-blog {
+        display: inline-block;
+        margin: 20px 0;
+        text-decoration: none;
+        font-weight: bold;
+        color: black;
+        background-color: #e1cead;
+        border-radius: 5px;
+        padding: 10px 20px;
+
+      }
+
+      .jump-to-bottom { 
+        display: inline-block;
+        margin: 20px 0;
+        text-decoration: none;
+        font-weight: bold;
+        color: black;
+        background-color: #e1cead;
+        border-radius: 5px;
+        padding: 10px 20px;
+      }
+
+      .button-row {
+        display: flex;
+        justify-content: space-between; 
+        align-items: center; 
+        margin: 20px 0;
+      }
+
+    </style>
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header id="top" class="header">
+      <a href="images/index/PennyWrinkleLogo.png" target="_self">
+      <img
+        src="images/index/PennyWrinkleLogo.png"
+        alt="Penny Wrinkle Logo"
+        title="Penny Wrinkle Logo PNG"
+        height="50"
+      />
+      </a>
+      <div>
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact</a>
+        <a href="biography.html">About Me</a>
+        <a href="#pages">Pages</a>
+        <a href="index.html#pages">Blogs</a>
+        <a href="photogallery.html">Gallery</a>
+        <a href="media.html">Media</a>
+      </div>
+    </header>
+
+    <hr />
+
+    <!-- MAIN CONTENT -->
+    <div class="content">
+      <h1>The Uncomfortable Truth About Programming</h1>
+      <h4>Written By: <b>Penny Wrinkle</b></h4>
+      <h4>Date: <b>02/03/2026</b></h4>
+      <a href="images/blog1/Laptop.png" target="_self">
+      <img src="images/blog1/Laptop.png" alt="Laptop" title="Laptop PNG" class="center-img" />
+      </a>
+
+      <!--TEST-->
+      <h2>Categories:</h2>
+      <div class="categories">
+      <a href="#part1"><h3>Part 1</h3></a>
+      <a href="#part2"><h3>Part 2</h3></a>
+      <a href="#part3"><h3>Part 3</h3></a>
+    </div>
+    <br />
+    <a href="#bottom" class="back-to-top-essay">Jump to the Bottom</a>
+    <br />
+    <nr></nr>
+<br>
+      <h3 id="part1">Practicality Over Passion?</h3>
+      <div class="clearfix">
+        <a href="images/blog1/gear.jpg" target="_self">
+        <img src="images/blog1/gear.jpg" class="img-right" alt="Gear Image" />
+        </a>
+        <p>
+          People view programming in many ways. To some, it is a niche hobby. To
+          others, it is a tool used to earn money aside from solving problems.
+          However, programming is not just about building softwares. And being a
+          programmer yourself is not just about being able to code.
+          <strong
+            >Doing it is difficult and many overlook the reason why before
+            choosing that path because it is admittedly one of the most
+            practical things you can do in today’s society</strong
+          >
+          having technology as one of its biggest backbones. This blog will
+          uncover the layers of what it truly takes to be a real programmer.
+        </p>
+      </div>
+      <div class="button-row">
+        <a href="#bottom" class="jump-to-bottom">Go to Bottom</a>
+        <a href="#top" class="back-to-top-blog">Go Back to Top</a>
+      </div>
+      <br>
+
+      <img
+        src="images/index/border.png"
+        alt="Border"
+        title="Border PNG"
+        class="center-img"
+        width="600"
+      />
+
+      <h3 id="part2">Coding vs Typing</h3>
+      <div class="clearfix">
+        <a href="images/blog1/program.jpg" target="_self">
+        <img
+          src="images/blog1/program.jpg"
+          class="img-left"
+          alt="Programming Image"
+          title="Programming JPG"
+        />
+        </a>
+        <p>
+          <b
+            <b>Programmer 1 codes to learn, and Programmer 2 codes to write code</b>,
+          however both know how to code. Truly, there are a lot of code
+          templates online in which people can paste anytime and anywhere. This
+          does not automatically diminish learning. Let college be our scenery
+          here. I have observed that this method is very rampant especially to
+          those with beginner-level knowledge, and on top of that, they have to
+          adjust themselves to strict time constraints school is setting for
+          them. With a setting like this, copying and pasting can be resourceful
+          at first, but when that becomes a habit, <b>learners might not realize
+          that they are slowly carving a path that leads to nothing</b>.
+          Requirements may have been passed but there was no real learning
+          there. <b>Real programming takes time</b>. It requires showing up frequently,
+          exploring more, trying different things, solving small problems at
+          times, and testing yourself about what you have learned. It is about
+          <b>self-diagnosis</b>, asking yourself what your knowledge gaps are and
+          constantly catching up. It is about knowing what it’s like to sit
+          through one problem for five hours, all sweaty, and mentally hitting a
+          brick wall. Ultimately, it is about <b>resilience</b>, and accepting the fact
+          that you will fail over and over again. When all these things come to
+          you at once, <b>it is important to think about what you can learn now and
+          not criticize yourself for not being the professional programmer you
+          want to be yet</b>. That’s just unrealistic. However, I myself fall victim
+          to this sometimes hence I try to remind myself just how broad of a
+          field programming is. It is hard at first but that is the point. <b>The
+          point is to learn enough to make what was once difficult easy</b>, and to
+          shape yourself to be the kind of programmer that’s courageous to learn
+          pretty much anything.
+        </p>
+      </div>
+      <div class="button-row">
+        <a href="#bottom" class="jump-to-bottom">Go to Bottom</a>
+        <a href="#top" class="back-to-top-blog">Go Back to Top</a>
+      </div>
+      <br>
+
+      <img
+        src="images/index/border.png"
+        alt="Border"
+        title="Border PNG"
+        class="center-img"
+        width="600"
+      />
+
+      <h3 id="part3">What Mastery Really Means</h3>
+      <div class="clearfix">
+        <a href="images/blog1/time.jpg" target="_self">
+        <img src="images/blog1/time.jpg" class="img-right" alt="Time Image" title="Time JPG"/>
+        </a>
+        <p>
+          
+         <b>Programming requires real commitment</b>. You don’t have to solve every
+          arithmetic problem in the world successfully, nor does your progress
+          have to be speedy. <b>It is about showing up and developing your passion
+          and willingness to learn it despite knowing that it is not the easiest
+          thing to do</b>. Programming may be technical, but it also involves heart
+          in such a way that you have cared enough to be knowledgeable about it,
+          and that you have become the type of programmer that is able to help
+          everyone through the means of technology. Whether you are a student or
+          an independent learner from home, <b>programming is possible and is a
+          challenge that can be overcome as long as real work is present</b>.</p>
+      </div>
+
+      <!-- PAGES NAVIGATION -->
+      <div class="blog-links" id="pages">
+        <h3 id="bottom">Navigate:</h3>
+        <a href="index.html">Home</a>
+        <a href="blog2.html">Blog 2</a>
+        <a href="blog3.html">Blog 3</a>
+        <a href="media.html">Media</a>
+      </div>
+
+      <!-- BACK TO TOP BUTTON -->
+      <div style="text-align: center">
+        <a href="#top" class="back-to-top">Go back to the top</a>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>&copy; 2026 Penny Wrinkler. All Rights Reserved.</p>
+      <p>
+        <a href="index.html">Home</a> | <a href="contact.html">Contact</a> |
+        <a href="biography.html">About Me</a>
+      </p>
+    </footer>
+  </body>
+</html>
